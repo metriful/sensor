@@ -150,7 +150,7 @@ This setup assumes that you are using Raspberry Pi OS. The standard OS version c
 |         SIT       |          8              |        GPIO 14        |
 |         RDY       |          11             |        GPIO 17        |
 
-* Raspberry Pi pin numbering is [shown here](https://web.archive.org/web/20230624215645/https://www.raspberrypi.com/documentation/computers/os.html#gpio-and-the-40-pin-header).
+* Raspberry Pi pin numbering is [shown here](https://raspberry.tips/en/raspberry-pi-gpio-pinout) (interactive GPIO pinout reference).
 * MS430 pin VIN is not used.
 * LIT/SIT connections are optional and only required if you are using light/sound interrupts.
 
